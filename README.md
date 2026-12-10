@@ -30,9 +30,10 @@ Notes/
 │   └── Docker.pdf
 │
 ├── GIT/
-│   └── GitNotes.pdf
+│   └── GITNotes.pdf
 │
-├── Java/.
+├── Java/
+│   ├── DesignPatternsInJava.pdf
 │   └── Java.pdf
 │
 └── WebDev/
