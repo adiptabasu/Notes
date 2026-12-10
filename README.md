@@ -63,7 +63,7 @@ Contributions are welcome! If you have any notes or improvements to share, pleas
 
 2. **Clone Your Fork**: Clone your forked repository to your local machine.
    ```sh
-   git clone https://github.com/adiptabasu/Notes.git
+   git clone https://github.com/<your-username>/Notes.git
    ```
 
 3. **Create a New Branch**: Create a new branch for your changes.
