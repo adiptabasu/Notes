@@ -97,5 +97,4 @@ If you have any questions, suggestions, or feedback, feel free to contact me:
 - **GitHub**: [Adipta Basu](https://github.com/adiptabasu)
 
 Thank you for visiting my notes repository!
-
 ---
