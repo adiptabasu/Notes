@@ -87,7 +87,7 @@ Contributions are welcome! If you have any notes or improvements to share, pleas
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.
 
 ## Contact
 
