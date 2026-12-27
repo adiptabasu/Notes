@@ -41,6 +41,13 @@ Notes/
     └── HTML & CSS.pdf
 ```
 
+### Available Notes
+
+- **Docker**: [Docker Notes](Docker/Docker.pdf)
+- **Git**: [Git Notes](GIT/GITNotes.pdf)
+- **Java**: [Java Notes](Java/Java.pdf) | [Design Patterns in Java](Java/DesignPatternsInJava.pdf)
+- **Web Development**: [HTML & CSS Notes](WebDev/HTML%20%26%20CSS.pdf)
+
 ## Usage
 
 To get the most out of this repository, follow these guidelines:
