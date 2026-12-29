@@ -9,6 +9,7 @@ Welcome to my Notes Repository! This repository contains all the notes I make on
 
 - [Overview](#overview)
 - [Structure](#structure)
+  - [Available Notes](#available-notes)
 - [Usage](#usage)
 - [Contributing](#contributing)
 - [License](#license)
